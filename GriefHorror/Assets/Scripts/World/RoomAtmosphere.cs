@@ -3,19 +3,6 @@ using GriefHorror.Systems;
 
 namespace GriefHorror.World
 {
-    /// <summary>
-    /// Makes a space respond to grief. As grief rises the room grows darker and
-    /// colder; as the player confronts memories and grief falls, warmth returns.
-    /// The house becomes a visible read-out of the character's inner state.
-    ///
-    /// Attach to a room's root and assign a Light (or put it on the Light
-    /// itself — Reset() grabs one automatically in the editor). A deliberately
-    /// simple starting point; later you can drive fog, post-processing, audio
-    /// filters, and geometry that literally closes in.
-    ///
-    /// Tuned for the Built-in Render Pipeline. If you use URP/HDRP, adjust the
-    /// intensity values to that pipeline's lighting units.
-    /// </summary>
     public class RoomAtmosphere : MonoBehaviour
     {
         [Header("Light response")]
