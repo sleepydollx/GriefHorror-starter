@@ -1,0 +1,52 @@
+# ---------------------------------------------------------------------
+# Unity .gitignore
+# Catatan penting: JANGAN ignore file .meta — Unity butuh itu untuk
+# melacak referensi antar-asset. File .meta HARUS ikut di-commit.
+# ---------------------------------------------------------------------
+
+# Folder yang di-generate Unity (aman untuk diabaikan, dibuat ulang otomatis)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# File proyek IDE (Visual Studio / Rider / VS Code) — di-generate ulang
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Hasil build
+*.apk
+*.aab
+*.app
+*.unitypackage
+*.unitypackage.meta
+
+# Crashlytics / analytics
+crashlytics-build.properties
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
